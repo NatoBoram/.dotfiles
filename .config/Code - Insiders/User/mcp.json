@@ -56,10 +56,13 @@
 			"type": "http",
 			"url": "https://mcp.mdn.mozilla.net"
 		},
+		"memory": {
+			"args": ["@modelcontextprotocol/server-memory@latest"],
+			"command": "bunx"
+		},
 		"playwright": {
 			"args": ["@playwright/mcp@latest"],
 			"command": "bunx",
-			"tools": ["*"],
 			"type": "stdio"
 		},
 		"stackoverflow": {
@@ -67,7 +70,6 @@
 			"url": "https://mcp.stackoverflow.com"
 		},
 		"svelte": {
-			"tools": ["*"],
 			"type": "http",
 			"url": "https://mcp.svelte.dev/mcp"
 		},
