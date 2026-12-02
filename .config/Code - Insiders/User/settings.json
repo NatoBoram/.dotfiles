@@ -370,7 +370,7 @@
 	"java.eclipse.downloadSources": true,
 	"java.format.settings.url": ".java-formatter.xml",
 	"java.inlayHints.parameterNames.enabled": "none",
-	"java.jdt.ls.java.home": "/home/nato/.asdf/installs/java/openjdk-27-jep401ea3+1-1",
+	"java.jdt.ls.java.home": "/home/nato/.asdf/installs/java/openjdk-27.0.1.0.3",
 	"java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable",
 	"java.maxConcurrentBuilds": 12,
 	"java.refactor.renameFromFileExplorer": "autoApply",
@@ -453,7 +453,7 @@
 				"github.copilot.chat.additionalReadAccessPaths": [
 					"/home/nato/.copilot/skills"
 				],
-				"java.jdt.ls.java.home": "/home/nato/.asdf/installs/java/openjdk-27-jep401ea3+1-1",
+				"java.jdt.ls.java.home": "/home/nato/.asdf/installs/java/openjdk-27.0.1.0.3",
 				"js/ts.tsserver.node.path": "/home/nato/.asdf/shims/bun",
 				"js/ts.tsserver.npm.path": "/home/nato/.asdf/shims/pnpm",
 				"vitest.nodeExecutable": "/home/nato/.asdf/shims/node"
